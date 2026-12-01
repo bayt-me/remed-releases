@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Check Latest Releases
+    url: https://github.com/bayt-me/remed-releases/releases
+    about: Please verify whether your issue is already resolved in the latest release before opening a new report.

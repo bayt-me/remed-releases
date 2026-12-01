@@ -1,0 +1,28 @@
+name: Feature Request / Feedback
+description: Suggest an improvement or share general feedback about REMED
+title: "[Feedback]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary / Idea
+      description: Describe the feature you'd like to see or the feedback you'd like to share.
+    validations:
+      required: true
+
+  - type: textarea
+    id: use-case
+    attributes:
+      label: Use Case
+      description: Why is this important or how would it help you?
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional Context
+      description: Add any mockups, examples, or extra details.
+    validations:
+      required: false

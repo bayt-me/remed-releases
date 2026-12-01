@@ -1,0 +1,13 @@
+# Release artifacts (binaries belong in GitHub Releases, not git history)
+*.apk
+*.aab
+*.idsig
+SHA256SUMS.txt
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor directories
+.vscode/
+.idea/
